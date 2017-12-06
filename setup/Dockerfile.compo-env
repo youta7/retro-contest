@@ -21,7 +21,7 @@ RUN . ~/venv/bin/activate && \
 
 RUN echo compo-env > /root/hostname
 RUN mkdir -p /root/compo/tmp
-COPY bash_profile /root/.bash_profile
+COPY setup/bash_profile /root/.bash_profile
 VOLUME /root/compo/tmp
 WORKDIR /root/compo
 ENTRYPOINT bash -l
